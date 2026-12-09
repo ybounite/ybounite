@@ -65,7 +65,7 @@ I'm interested in **system design, clean architecture, distributed systems, and 
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Private repository · In development</strong></td>
-<td width="50%" valign="top"><a href="https://github.com/ybounite/webserv"><strong>Explore WebServ ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://github.com/ybounite/webserv"><strong>Explore WebServer ↗</strong></a></td>
 </tr>
 
 <!-- ------------- -->
