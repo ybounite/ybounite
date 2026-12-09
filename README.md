@@ -50,7 +50,7 @@ I'm interested in **system design, clean architecture, distributed systems, and 
 </td>
 <td width="50%" valign="top">
 
-<h3>02 · WebServ</h3>
+<h3>02 · Web Server</h3>
 
 <p><strong>Networking &amp; low-level programming</strong></p>
 
